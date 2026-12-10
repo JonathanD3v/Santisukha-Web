@@ -56,12 +56,12 @@ export default function Welcome() {
               animate ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"
             }`}
           >
-            Nurturing minds.
+            Cultivating wisdom.
             <br />
             <span className="font-serif italic text-gold-soft">
-              Serving
+              Inspiring
             </span>{" "}
-            the community.
+            compassion.
           </h1>
         </div>
 
