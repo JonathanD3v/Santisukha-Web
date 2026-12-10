@@ -14,13 +14,6 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
 export default function Home() {
-  const scrollToBottom = () => {
-    window.scrollTo({
-      top: document.body.scrollHeight,
-      behavior: "smooth",
-    });
-  };
-
   return (
     <div className="santisukha-theme min-h-screen bg-[#11100e] text-white">
       <div className="relative min-h-screen">
@@ -56,7 +49,7 @@ export default function Home() {
 
           <section
             id="about"
-            className="relative overflow-hidden py-24 sm:py-32 lg:py-40"
+            className="relative overflow-hidden py-16 sm:py-20 lg:py-24"
           >
             <div
               className="pointer-events-none absolute left-1/2 top-1/2 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold/[0.035] blur-[140px]"
@@ -64,7 +57,7 @@ export default function Home() {
             />
 
             <div className="relative mx-auto max-w-6xl px-6 sm:px-8">
-              <div className="mb-12 flex items-center justify-center gap-4 sm:mb-16">
+              <div className="mb-8 flex items-center justify-center gap-4 sm:mb-10">
                 <span className="h-px w-10 bg-gold/50 sm:w-16" />
 
                 <span className="text-[10px] font-medium uppercase tracking-[0.45em] text-gold/70 sm:text-xs">
@@ -88,7 +81,7 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="mx-auto my-12 flex items-center justify-center gap-4">
+              <div className="mx-auto my-8 flex items-center justify-center gap-4">
                 <span className="h-px w-16 bg-white/10 sm:w-24" />
               </div>
 
@@ -101,7 +94,7 @@ export default function Home() {
                   successfully pass our entrance examination.
                 </p>
 
-                <p className="mt-6 text-sm leading-7 text-white/40 sm:text-base sm:leading-8">
+                <p className="mt-4 text-sm leading-7 text-white/40 sm:text-base sm:leading-8">
                   Our mission is to nurture young minds and create brighter
                   futures for the community in{" "}
                   <span className="font-serif italic text-white/70">
@@ -110,7 +103,7 @@ export default function Home() {
                   .
                 </p>
 
-                <p className="mt-6 text-sm leading-7 text-white/40 sm:text-base sm:leading-8">
+                <p className="mt-4 text-sm leading-7 text-white/40 sm:text-base sm:leading-8">
                   Since our founding, compassionate volunteer teachers and
                   generous supporters have helped us support hundreds of
                   students. We believe education is the foundation for a better
@@ -118,9 +111,9 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="mx-auto mt-16 max-w-3xl border-y border-white/[0.08] sm:mt-20">
+              <div className="mx-auto mt-12 max-w-3xl border-y border-white/[0.08] sm:mt-14">
                 <div className="grid grid-cols-1 sm:grid-cols-2 sm:divide-x sm:divide-white/[0.08]">
-                  <div className="px-6 py-8 text-center sm:py-10">
+                  <div className="px-6 py-6 text-center sm:py-7">
                     <p className="text-3xl font-light tracking-tight text-white sm:text-4xl">
                       2005
                     </p>
@@ -130,7 +123,7 @@ export default function Home() {
                     </p>
                   </div>
 
-                  <div className="border-t border-white/[0.08] px-6 py-8 text-center sm:border-t-0 sm:py-10">
+                  <div className="border-t border-white/[0.08] px-6 py-6 text-center sm:border-t-0 sm:py-7">
                     <p className="text-3xl font-light tracking-tight text-white sm:text-4xl">
                       4000
                       <span className="text-gold">+</span>

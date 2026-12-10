@@ -103,13 +103,13 @@ export default function AyeNyingCe() {
         <div className="absolute right-[-200px] top-[40%] h-[400px] w-[400px] rounded-full bg-gold-muted/[0.035] blur-[120px]" />
       </div>
 
-      <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-12 lg:py-24">
+      <div className="relative mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:px-12 lg:py-16">
         <section className="relative flex min-h-[75vh] flex-col items-center justify-center text-center">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="mb-8 flex items-center gap-4"
+            className="mb-6 flex items-center gap-4"
           >
             <span className="h-px w-10 bg-gold/50" />
 
@@ -142,7 +142,7 @@ export default function AyeNyingCe() {
               duration: 0.9,
               delay: 0.35,
             }}
-            className="mt-8 max-w-2xl text-sm uppercase tracking-[0.25em] text-white/45 sm:text-base"
+            className="mt-6 max-w-2xl text-sm uppercase tracking-[0.25em] text-white/45 sm:text-base"
           >
             & The Five Buddhas Magga Boat
           </motion.p>
@@ -154,7 +154,7 @@ export default function AyeNyingCe() {
               duration: 1,
               delay: 0.55,
             }}
-            className="mt-5 text-base text-gold-soft/70 sm:text-lg"
+            className="mt-4 text-base text-gold-soft/70 sm:text-lg"
           >
             “အေးငြိမ်းစေ” ဓမ္မကျောင်းတော် နှင့် မဂ္ဂင်ဖောင်တော်
           </motion.p>
@@ -166,7 +166,7 @@ export default function AyeNyingCe() {
               duration: 1,
               delay: 0.8,
             }}
-            className="mt-10 h-px bg-gold/50"
+            className="mt-8 h-px bg-gold/50"
           />
 
           <motion.p
@@ -174,7 +174,7 @@ export default function AyeNyingCe() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
-            className="mt-10 max-w-2xl text-sm leading-7 text-white/55 sm:text-base sm:leading-8"
+            className="mt-8 max-w-2xl text-sm leading-7 text-white/55 sm:text-base sm:leading-8"
           >
             This sacred construction project, inspired by the Dhamma, is
             dedicated to building the Aye Nying Ce Pagoda and the Five Buddhas
@@ -209,16 +209,16 @@ export default function AyeNyingCe() {
           </motion.div>
         </section>
 
-        <section className="py-24 sm:py-32">
+        <section className="py-16 sm:py-20">
           <motion.div
             variants={fadeUp}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
-            className="grid gap-10 lg:grid-cols-[1fr_2fr] lg:items-end"
+            className="grid gap-8 lg:grid-cols-[1fr_2fr] lg:items-end"
           >
             <div>
-              <p className="mb-4 text-[10px] uppercase tracking-[0.4em] text-gold/70">
+              <p className="mb-3 text-[10px] uppercase tracking-[0.4em] text-gold/70">
                 The Journey
               </p>
 
@@ -242,7 +242,7 @@ export default function AyeNyingCe() {
           aria-label="Aye Nying Ce photo gallery"
           className="scroll-mt-24"
         >
-          <div className="mb-8 flex flex-col gap-5 sm:mb-10 sm:flex-row sm:items-end sm:justify-between">
+          <div className="mb-6 flex flex-col gap-4 sm:mb-8 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="mb-3 text-[10px] font-medium uppercase tracking-[0.3em] text-gold-light">
                 Photo journal
@@ -251,7 +251,7 @@ export default function AyeNyingCe() {
             <p className="text-sm text-white/55">Aye Nying Ce · photos</p>
           </div>
 
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {photos.map((photo, index) => (
               <motion.article
                 key={photo.number}
@@ -310,7 +310,7 @@ export default function AyeNyingCe() {
           </div>
         </section>
 
-        <section className="relative py-32 sm:py-44">
+        <section className="relative py-24 sm:py-32">
           <div className="absolute left-1/2 top-0 h-20 w-px -translate-x-1/2 bg-gradient-to-b from-gold/40 to-transparent" />
 
           <motion.div
@@ -325,12 +325,12 @@ export default function AyeNyingCe() {
               to all beings.”
             </blockquote>
 
-            <p className="mx-auto mt-8 max-w-xl text-sm leading-7 text-white/35">
+            <p className="mx-auto mt-6 max-w-xl text-sm leading-7 text-white/35">
               May all supporters of this sacred journey attain health,
               happiness, peace of mind, and progress along the Magga path.
             </p>
 
-            <div className="mx-auto mt-12 flex items-center justify-center gap-4">
+            <div className="mx-auto mt-8 flex items-center justify-center gap-4">
               <span className="h-px w-12 bg-white/10" />
               <span className="text-[9px] uppercase tracking-[0.4em] text-white/25">
                 Aye Nying Ce

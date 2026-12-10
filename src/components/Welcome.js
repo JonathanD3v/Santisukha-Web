@@ -25,7 +25,7 @@ export default function Welcome() {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-center overflow-hidden pt-24"
+      className="relative flex min-h-screen items-center overflow-hidden pt-20"
     >
       <div
         className="pointer-events-none absolute left-1/2 top-1/2 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold/[0.045] blur-[140px]"
@@ -37,7 +37,7 @@ export default function Welcome() {
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto w-full max-w-7xl px-6 pb-20 sm:px-8 lg:px-12">
+      <div className="relative mx-auto w-full max-w-7xl px-6 pb-16 sm:px-8 lg:px-12">
         <div
           className={`flex items-center gap-4 transition-all duration-1000 ${
             animate ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
@@ -50,7 +50,7 @@ export default function Welcome() {
           </span>
         </div>
 
-        <div className="mt-10 max-w-5xl sm:mt-14 lg:mt-16">
+        <div className="mt-8 max-w-5xl sm:mt-10 lg:mt-12">
           <h1
             className={`text-5xl font-light leading-[0.98] tracking-[-0.055em] text-[#f7f4ec] transition-all duration-[1200ms] ease-out sm:text-6xl md:text-7xl lg:text-[90px] xl:text-[105px] ${
               animate ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"
@@ -66,7 +66,7 @@ export default function Welcome() {
         </div>
 
         <div
-          className={`mt-10 max-w-2xl transition-all duration-1000 ${
+          className={`mt-7 max-w-2xl transition-all duration-1000 ${
             animate ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
           }`}
           style={{
@@ -86,7 +86,7 @@ export default function Welcome() {
         </div>
 
         <div
-          className={`mt-10 transition-all duration-1000 ${
+          className={`mt-7 transition-all duration-1000 ${
             animate ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
           }`}
           style={{

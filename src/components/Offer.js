@@ -28,7 +28,7 @@ export default function Offer() {
   return (
     <section
       id="offer"
-      className="relative overflow-hidden bg-[#171511] py-24 sm:py-32 lg:py-36"
+      className="relative overflow-hidden bg-[#171511] py-16 sm:py-20 lg:py-24"
     >
       <div
         className="pointer-events-none absolute left-1/2 top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold/[0.025] blur-[150px]"
@@ -37,7 +37,7 @@ export default function Offer() {
 
       <div className="relative mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="mb-6 flex items-center justify-center gap-4">
+          <div className="mb-4 flex items-center justify-center gap-4">
             <span className="h-px w-10 bg-gold/60 sm:w-14" />
 
             <span className="text-[10px] uppercase tracking-[0.45em] text-gold/70 sm:text-xs">
@@ -55,7 +55,7 @@ export default function Offer() {
             </span>
           </h2>
 
-          <p className="mx-auto mt-8 max-w-2xl text-sm leading-7 text-white/45 sm:text-base sm:leading-8">
+          <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/45 sm:text-base sm:leading-8">
             Our monastery warmly welcomes all supporters to participate in
             meaningful donation ceremonies and spiritual activities. Together,
             we nurture faith, community and compassion through sacred offerings
@@ -63,7 +63,7 @@ export default function Offer() {
           </p>
         </div>
 
-        <div className="mx-auto mt-16 max-w-4xl sm:mt-20">
+        <div className="mx-auto mt-12 max-w-4xl sm:mt-14">
           <div className="grid grid-cols-2 border-y border-white/[0.08] md:grid-cols-4">
             {cards.map((card, index) => {
               const active = show === card.id;
@@ -86,7 +86,7 @@ export default function Offer() {
                   />
 
                   <div
-                    className={`px-4 py-6 transition-colors duration-500 sm:px-6 sm:py-8 ${
+                    className={`px-4 py-5 transition-colors duration-500 sm:px-6 sm:py-6 ${
                       active ? "bg-gold/[0.035]" : ""
                     }`}
                   >
@@ -114,7 +114,7 @@ export default function Offer() {
           </div>
         </div>
 
-        <div className="mx-auto mt-10 max-w-5xl sm:mt-12">
+        <div className="mx-auto mt-8 max-w-5xl sm:mt-10">
           <div className="relative">
             <OfferPhoto show={show} />
 
@@ -126,20 +126,20 @@ export default function Offer() {
         </div>
 
         {selectedCard && (
-          <div className="mx-auto mt-10 flex max-w-5xl flex-col justify-between gap-8 border-b border-white/[0.08] pb-10 sm:flex-row sm:items-end">
+          <div className="mx-auto mt-8 flex max-w-5xl flex-col justify-between gap-6 border-b border-white/[0.08] pb-8 sm:flex-row sm:items-end">
             <div className="max-w-2xl">
               <p className="text-[9px] uppercase tracking-[0.35em] text-gold/60">
                 Offering {selectedCard.id}
               </p>
 
-              <h3 className="mt-3 text-2xl font-light leading-tight text-white sm:text-3xl">
+              <h3 className="mt-2 text-2xl font-light leading-tight text-white sm:text-3xl">
                 {selectedCard.label}
               </h3>
             </div>
           </div>
         )}
 
-        <div className="mx-auto mt-16 max-w-2xl text-center sm:mt-20">
+        <div className="mx-auto mt-12 max-w-2xl text-center sm:mt-14">
           <p className="font-serif text-lg italic leading-8 text-white/35 sm:text-xl">
             "May every act of generosity become a source of peace, wisdom and
             blessings for all beings."

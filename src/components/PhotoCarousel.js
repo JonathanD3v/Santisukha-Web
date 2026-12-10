@@ -63,7 +63,7 @@ export default function PhotoCarousel() {
   return (
     <section
       id="gallery"
-      className="relative overflow-hidden py-24 sm:py-32 lg:py-40"
+      className="relative overflow-hidden py-16 sm:py-20 lg:py-24"
     >
       {/* =====================================================
           BLURRED BACKGROUND
@@ -88,9 +88,9 @@ export default function PhotoCarousel() {
         {/* =====================================================
             HEADER
         ====================================================== */}
-        <div className="mb-10 flex flex-col justify-between gap-6 sm:mb-12 md:flex-row md:items-end">
+        <div className="mb-8 flex flex-col justify-between gap-5 sm:mb-10 md:flex-row md:items-end">
           <div>
-            <div className="mb-5 flex items-center gap-4">
+            <div className="mb-4 flex items-center gap-4">
               <span className="h-px w-10 bg-gold/60" />
 
               <span className="text-[10px] uppercase tracking-[0.32em] text-gold-soft/90 sm:text-xs">
@@ -132,7 +132,7 @@ export default function PhotoCarousel() {
                   <img
                     src={src}
                     alt={`Gallery ${index + 1}`}
-                    className="h-[55vh] min-h-[350px] w-full object-cover transition-transform duration-[5000ms] ease-out sm:h-[65vh] sm:min-h-[500px] lg:h-[75vh] lg:min-h-[600px]"
+                    className="h-[48vh] min-h-[300px] w-full object-cover transition-transform duration-[5000ms] ease-out sm:h-[56vh] sm:min-h-[400px] lg:h-[64vh] lg:min-h-[480px]"
                   />
 
                   {/* Image Gradient */}

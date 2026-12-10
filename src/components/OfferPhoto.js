@@ -42,9 +42,9 @@ export default function OfferPhoto({ show }) {
   if (!selected) return null;
 
   return (
-    <div className="pt-6">
+    <div className="pt-4">
       {/* Section Title */}
-      <div className="flex items-center gap-3 mb-6">
+      <div className="flex items-center gap-3 mb-4">
         <p className="text-green-600 font-semibold text-2xl tracking-wide">
           {selected.title}
         </p>
@@ -52,35 +52,35 @@ export default function OfferPhoto({ show }) {
       </div>
 
       {/* Main Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
         {/* Image Section */}
-        <div className="bg-white rounded-2xl shadow-lg p-4 transition-all duration-300 ease-in-out hover:shadow-xl">
+        <div className="bg-white rounded-2xl shadow-lg p-3 transition-all duration-300 ease-in-out hover:shadow-xl">
           <img
             src={selected.images[0]}
-            className="rounded-xl w-full mb-4 object-cover transition-transform duration-300 ease-in-out hover:scale-105"
+            className="rounded-xl w-full mb-3 object-cover transition-transform duration-300 ease-in-out hover:scale-105"
             alt="Main"
           />
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3">
             <img
               src={selected.images[1]}
-              className="rounded-lg h-[160px] w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-md"
+              className="rounded-lg h-[140px] w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-md"
               alt="Secondary 1"
             />
             <img
               src={selected.images[2]}
-              className="rounded-lg h-[160px] w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-md"
+              className="rounded-lg h-[140px] w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-md"
               alt="Secondary 2"
             />
           </div>
         </div>
 
         {/* Content Section */}
-        <div className="bg-white rounded-2xl shadow-lg p-6 transition-all duration-300 ease-in-out hover:shadow-xl text-slate-800 leading-relaxed">
-          <ul className="list-decimal list-inside space-y-4">
+        <div className="bg-white rounded-2xl shadow-lg p-5 transition-all duration-300 ease-in-out hover:shadow-xl text-slate-800 leading-relaxed">
+          <ul className="list-decimal list-inside space-y-3">
             {selected.data?.map((item, index) => (
               <li key={index} className="font-semibold text-base">
                 {item.title}
-                <ul className="list-disc list-inside ps-4 mt-2 space-y-1 font-normal text-sm text-gray-700">
+                <ul className="list-disc list-inside ps-4 mt-1.5 space-y-1 font-normal text-sm text-gray-700">
                   {item.details?.map((detail, i) => (
                     <li key={i}>{detail}</li>
                   ))}

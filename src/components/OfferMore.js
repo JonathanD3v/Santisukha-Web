@@ -35,11 +35,11 @@ export default function OfferMore() {
   return (
     <section
       id="events"
-      className="relative overflow-hidden bg-[#171511] py-24 sm:py-32 lg:py-36"
+      className="relative overflow-hidden bg-[#171511] py-16 sm:py-20 lg:py-24"
     >
       <div className="relative mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
         <div className="max-w-3xl">
-          <div className="mb-6 flex items-center gap-4">
+          <div className="mb-4 flex items-center gap-4">
             <span className="h-px w-10 bg-gold/60 sm:w-14" />
 
             <span className="text-[10px] uppercase tracking-[0.32em] text-gold-soft/90 sm:text-xs">
@@ -55,7 +55,7 @@ export default function OfferMore() {
             </span>
           </h2>
 
-          <p className="mt-8 max-w-2xl text-sm leading-7 text-white/70 sm:text-base sm:leading-8">
+          <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70 sm:text-base sm:leading-8">
             With deep reverence, we welcome donors and devotees to witness the
             serene moments of our Dāna, ceremonies and monastery activities.
             These occasions represent a journey of merit, loving-kindness and
@@ -63,7 +63,7 @@ export default function OfferMore() {
           </p>
         </div>
 
-        <div className="mt-16 border-y border-white/[0.08] sm:mt-20">
+        <div className="mt-12 border-y border-white/[0.08] sm:mt-14">
           <div className="grid grid-cols-1 md:grid-cols-2">
             {cards.map((card, index) => {
               const active = show === card.id;
@@ -78,7 +78,7 @@ export default function OfferMore() {
                   } ${index >= 2 ? "border-t border-white/[0.08]" : ""}`}
                 >
                   <div
-                    className={`relative flex min-h-[150px] gap-5 p-6 sm:min-h-[170px] sm:p-8 lg:p-10 ${
+                    className={`relative flex min-h-[130px] gap-4 p-5 sm:min-h-[150px] sm:p-6 lg:p-8 ${
                       active ? "bg-gold/[0.035]" : ""
                     }`}
                   >
@@ -114,7 +114,7 @@ export default function OfferMore() {
                       </h3>
 
                       <div
-                        className={`mt-5 flex items-center gap-3 text-[9px] uppercase tracking-[0.3em] transition-all duration-300 ${
+                        className={`mt-4 flex items-center gap-3 text-[9px] uppercase tracking-[0.3em] transition-all duration-300 ${
                           active
                             ? "text-gold-light/80"
                             : "text-white/20 group-hover:text-white/40"
@@ -139,7 +139,7 @@ export default function OfferMore() {
         </div>
 
         {selectedCard && (
-          <div className="mt-10 sm:mt-12">
+          <div className="mt-8 sm:mt-10">
             <div className="mb-5 flex items-end justify-between gap-5">
               <div>
                 <p className="text-[9px] uppercase tracking-[0.35em] text-gold/60">

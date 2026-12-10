@@ -23,16 +23,8 @@ export default function Footer() {
         aria-hidden="true"
       />
 
-      {/* =====================================================
-          MAIN FOOTER
-      ====================================================== */}
-
-      <div className="relative mx-auto max-w-7xl px-6 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-28">
-        <div className="grid gap-14 lg:grid-cols-[1.5fr_0.7fr_0.7fr] lg:gap-20">
-          {/* =================================================
-              BRAND
-          ================================================== */}
-
+      <div className="relative mx-auto max-w-7xl px-6 py-12 sm:px-8 sm:py-14 lg:px-12 lg:py-16">
+        <div className="grid gap-9 lg:grid-cols-[1.5fr_0.7fr_0.7fr] lg:gap-12">
           <div>
             {/* Logo / Brand */}
             <button
@@ -45,7 +37,7 @@ export default function Footer() {
                 <div className="absolute inset-0 rounded-full bg-gold/10 blur-xl transition-all duration-500 group-hover:bg-gold/20" />
 
                 {/* Logo container */}
-                <div className="relative flex h-16 w-16 items-center justify-center rounded-full border border-white/10 bg-white/[0.02] p-2 transition-all duration-500 group-hover:border-gold/30">
+                <div className="relative flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/[0.02] p-1.5 transition-all duration-500 group-hover:border-gold/30">
                   <img
                     src={logo}
                     alt="Santi Sukha Monastery Logo"
@@ -67,7 +59,7 @@ export default function Footer() {
             </button>
 
             {/* Description */}
-            <p className="mt-8 max-w-md text-sm leading-7 text-white/40 sm:text-base sm:leading-8">
+            <p className="mt-5 max-w-md text-sm leading-7 text-white/40 sm:text-sm sm:leading-7">
               PKOC (Parami Knowledge Offering Center) is dedicated to spreading
               wisdom, supporting education, and uplifting the community in
               <span className="font-serif italic text-white/60">
@@ -78,25 +70,21 @@ export default function Footer() {
             </p>
 
             {/* Established */}
-            <div className="mt-8 flex items-center gap-4">
+            <div className="mt-5 flex items-center gap-4">
               <span className="h-px w-10 bg-gold/50" />
 
               <span className="text-[9px] uppercase tracking-[0.35em] text-white/25">
-                Serving since 2005
+                Since 2005
               </span>
             </div>
           </div>
 
-          {/* =================================================
-              NAVIGATION
-          ================================================== */}
-
           <div>
-            <p className="mb-6 text-[9px] uppercase tracking-[0.4em] text-gold/70">
+            <p className="mb-4 text-[9px] uppercase tracking-[0.4em] text-gold/70">
               Explore
             </p>
 
-            <nav className="flex flex-col items-start gap-4">
+            <nav className="flex flex-col items-start gap-3">
               <button
                 type="button"
                 onClick={() => scrollToSection("home")}
@@ -139,16 +127,12 @@ export default function Footer() {
             </nav>
           </div>
 
-          {/* =================================================
-              CONTACT
-          ================================================== */}
-
           <div>
-            <p className="mb-6 text-[9px] uppercase tracking-[0.4em] text-gold/70">
+            <p className="mb-4 text-[9px] uppercase tracking-[0.4em] text-gold/70">
               Contact
             </p>
 
-            <div className="space-y-5">
+            <div className="space-y-4">
               {/* Phone */}
               <div>
                 <p className="mb-1 text-[9px] uppercase tracking-[0.25em] text-white/20">
@@ -183,24 +167,22 @@ export default function Footer() {
                   Location
                 </p>
 
-                <p className="text-sm text-white/50">Pakokku, Myanmar</p>
+                <p className="text-sm text-white/50">
+                  No(1) Ward, Near Myoma Market,Pakokku, Myanmar
+                </p>
               </div>
             </div>
           </div>
         </div>
 
-        {/* =====================================================
-            SOCIAL
-        ====================================================== */}
-
-        <div className="mt-16 border-t border-white/[0.07] pt-8 sm:mt-20">
-          <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
+        <div className="mt-10 border-t border-white/[0.07] pt-6 sm:mt-12">
+          <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
             <div>
               <p className="text-[9px] uppercase tracking-[0.35em] text-white/20">
                 Follow our journey
               </p>
 
-              <div className="mt-4 flex items-center gap-5">
+              <div className="mt-3 flex items-center gap-5">
                 <a
                   href="https://www.facebook.com/profile.php?id=61578704758939"
                   target="_blank"
@@ -255,11 +237,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* =====================================================
-            COPYRIGHT
-        ====================================================== */}
-
-        <div className="mt-10 flex flex-col gap-2 border-t border-white/[0.04] pt-6 text-[9px] uppercase tracking-[0.2em] text-white/15 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-6 flex flex-col gap-2 border-t border-white/[0.04] pt-4 text-[9px] uppercase tracking-[0.2em] text-white/30 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} Sasana Byatti Santi Sukha Monastery
           </p>

@@ -41,7 +41,7 @@ export default function Header() {
 
   return (
     <header className="fixed left-0 top-0 z-50 w-full border-b border-white/[0.1] bg-[#171511]/90 shadow-[0_8px_32px_rgba(0,0,0,0.22)] backdrop-blur-xl">
-      <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
+      <div className="mx-auto flex h-[70px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
         {/* =====================================================
             LOGO
         ====================================================== */}
@@ -77,7 +77,7 @@ export default function Header() {
             DESKTOP NAVIGATION
         ====================================================== */}
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-6 md:flex">
           <button
             type="button"
             onClick={() => handleNavClick("home")}
@@ -187,11 +187,11 @@ export default function Header() {
             : "max-h-0 border-t-transparent opacity-0"
         }`}
       >
-        <nav className="flex flex-col px-6 py-5">
+        <nav className="flex flex-col px-6 py-4">
           <button
             type="button"
             onClick={() => handleNavClick("home")}
-            className="border-b border-white/[0.08] py-4 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
+            className="border-b border-white/[0.08] py-3.5 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
           >
             Home
           </button>
@@ -199,7 +199,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("events")}
-            className="border-b border-white/[0.08] py-4 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
+            className="border-b border-white/[0.08] py-3.5 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
           >
             Events
           </button>
@@ -207,7 +207,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("about")}
-            className="border-b border-white/[0.08] py-4 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
+            className="border-b border-white/[0.08] py-3.5 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
           >
             About
           </button>
@@ -215,7 +215,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("gallery")}
-            className="border-b border-white/[0.08] py-4 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
+            className="border-b border-white/[0.08] py-3.5 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
           >
             Gallery
           </button>
@@ -223,7 +223,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("contact")}
-            className="mt-5 flex items-center justify-between rounded-full border border-gold/70 bg-gold px-5 py-3.5 text-left text-[10px] font-semibold uppercase tracking-[0.2em] text-[#18140d] transition-all hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-soft"
+            className="mt-4 flex items-center justify-between rounded-full border border-gold/70 bg-gold px-5 py-3 text-left text-[10px] font-semibold uppercase tracking-[0.2em] text-[#18140d] transition-all hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-soft"
           >
             Contact
 
