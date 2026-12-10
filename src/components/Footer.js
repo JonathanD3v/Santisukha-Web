@@ -16,23 +16,10 @@ export default function Footer() {
   return (
     <footer
       id="contact"
-      className="relative overflow-hidden border-t border-white/[0.07] bg-[#0a0907] text-white"
+      className="relative overflow-hidden border-t border-white/[0.1] bg-[#0b0a08] text-white"
     >
-      {/* =====================================================
-          BACKGROUND
-      ====================================================== */}
-
       <div
-        className="pointer-events-none absolute bottom-[-50px] left-1/2 -translate-x-1/2 select-none"
-        aria-hidden="true"
-      >
-        <span className="whitespace-nowrap text-[140px] font-bold tracking-[-0.08em] text-white/[0.018] sm:text-[220px] md:text-[300px] lg:text-[400px]">
-          SANTI SUKHA
-        </span>
-      </div>
-
-      <div
-        className="pointer-events-none absolute left-1/2 top-1/2 h-[400px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-yellow-500/[0.02] blur-[140px]"
+        className="pointer-events-none absolute left-1/2 top-1/2 h-[400px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold/[0.02] blur-[140px]"
         aria-hidden="true"
       />
 
@@ -46,66 +33,66 @@ export default function Footer() {
               BRAND
           ================================================== */}
 
-<div>
-  {/* Logo / Brand */}
-  <button
-    type="button"
-    onClick={() => scrollToSection("home")}
-    className="group flex items-center gap-4"
-  >
-    <div className="relative">
-      {/* Soft glow behind logo */}
-      <div className="absolute inset-0 rounded-full bg-yellow-500/10 blur-xl transition-all duration-500 group-hover:bg-yellow-500/20" />
+          <div>
+            {/* Logo / Brand */}
+            <button
+              type="button"
+              onClick={() => scrollToSection("home")}
+              className="group flex items-center gap-4"
+            >
+              <div className="relative">
+                {/* Soft glow behind logo */}
+                <div className="absolute inset-0 rounded-full bg-gold/10 blur-xl transition-all duration-500 group-hover:bg-gold/20" />
 
-      {/* Logo container */}
-      <div className="relative flex h-16 w-16 items-center justify-center rounded-full border border-white/10 bg-white/[0.02] p-2 transition-all duration-500 group-hover:border-yellow-500/30">
-        <img
-          src={logo}
-          alt="Santi Sukha Monastery Logo"
-          className="h-full w-full object-contain"
-        />
-      </div>
-    </div>
+                {/* Logo container */}
+                <div className="relative flex h-16 w-16 items-center justify-center rounded-full border border-white/10 bg-white/[0.02] p-2 transition-all duration-500 group-hover:border-gold/30">
+                  <img
+                    src={logo}
+                    alt="Santi Sukha Monastery Logo"
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+              </div>
 
-    {/* Brand name */}
-    <div className="text-left">
-      <p className="text-sm font-medium uppercase tracking-[0.25em] text-white">
-        Sasana Byatti Santi Sukha
-      </p>
+              {/* Brand name */}
+              <div className="text-left">
+                <p className="text-sm font-medium uppercase tracking-[0.25em] text-white">
+                  Sasana Byatti Santi Sukha
+                </p>
 
-      <p className="mt-1 text-[9px] uppercase tracking-[0.35em] text-white/30">
-        Monastery
-      </p>
-    </div>
-  </button>
+                <p className="mt-1 text-[9px] uppercase tracking-[0.35em] text-white/30">
+                  Monastery
+                </p>
+              </div>
+            </button>
 
-  {/* Description */}
-  <p className="mt-8 max-w-md text-sm leading-7 text-white/40 sm:text-base sm:leading-8">
-    PKOC (Parami Knowledge Offering Center) is dedicated to spreading
-    wisdom, supporting education, and uplifting the community in
-    <span className="font-serif italic text-white/60">
-      {" "}
-      Pakokku, Myanmar
-    </span>
-    .
-  </p>
+            {/* Description */}
+            <p className="mt-8 max-w-md text-sm leading-7 text-white/40 sm:text-base sm:leading-8">
+              PKOC (Parami Knowledge Offering Center) is dedicated to spreading
+              wisdom, supporting education, and uplifting the community in
+              <span className="font-serif italic text-white/60">
+                {" "}
+                Pakokku, Myanmar
+              </span>
+              .
+            </p>
 
-  {/* Established */}
-  <div className="mt-8 flex items-center gap-4">
-    <span className="h-px w-10 bg-yellow-500/50" />
+            {/* Established */}
+            <div className="mt-8 flex items-center gap-4">
+              <span className="h-px w-10 bg-gold/50" />
 
-    <span className="text-[9px] uppercase tracking-[0.35em] text-white/25">
-      Serving since 2005
-    </span>
-  </div>
-</div>
+              <span className="text-[9px] uppercase tracking-[0.35em] text-white/25">
+                Serving since 2005
+              </span>
+            </div>
+          </div>
 
           {/* =================================================
               NAVIGATION
           ================================================== */}
 
           <div>
-            <p className="mb-6 text-[9px] uppercase tracking-[0.4em] text-yellow-500/70">
+            <p className="mb-6 text-[9px] uppercase tracking-[0.4em] text-gold/70">
               Explore
             </p>
 
@@ -113,7 +100,7 @@ export default function Footer() {
               <button
                 type="button"
                 onClick={() => scrollToSection("home")}
-                className="text-sm text-white/45 transition-colors duration-300 hover:text-yellow-400"
+                className="text-sm text-white/45 transition-colors duration-300 hover:text-gold-light"
               >
                 Home
               </button>
@@ -121,7 +108,7 @@ export default function Footer() {
               <button
                 type="button"
                 onClick={() => scrollToSection("events")}
-                className="text-sm text-white/45 transition-colors duration-300 hover:text-yellow-400"
+                className="text-sm text-white/45 transition-colors duration-300 hover:text-gold-light"
               >
                 Events
               </button>
@@ -129,7 +116,7 @@ export default function Footer() {
               <button
                 type="button"
                 onClick={() => scrollToSection("about")}
-                className="text-sm text-white/45 transition-colors duration-300 hover:text-yellow-400"
+                className="text-sm text-white/45 transition-colors duration-300 hover:text-gold-light"
               >
                 About Us
               </button>
@@ -137,7 +124,7 @@ export default function Footer() {
               <button
                 type="button"
                 onClick={() => scrollToSection("gallery")}
-                className="text-sm text-white/45 transition-colors duration-300 hover:text-yellow-400"
+                className="text-sm text-white/45 transition-colors duration-300 hover:text-gold-light"
               >
                 Gallery
               </button>
@@ -145,7 +132,7 @@ export default function Footer() {
               <button
                 type="button"
                 onClick={() => scrollToSection("offer")}
-                className="text-sm text-white/45 transition-colors duration-300 hover:text-yellow-400"
+                className="text-sm text-white/45 transition-colors duration-300 hover:text-gold-light"
               >
                 Offerings
               </button>
@@ -157,7 +144,7 @@ export default function Footer() {
           ================================================== */}
 
           <div>
-            <p className="mb-6 text-[9px] uppercase tracking-[0.4em] text-yellow-500/70">
+            <p className="mb-6 text-[9px] uppercase tracking-[0.4em] text-gold/70">
               Contact
             </p>
 
@@ -170,7 +157,7 @@ export default function Footer() {
 
                 <a
                   href="tel:09401509091"
-                  className="text-sm text-white/50 transition-colors duration-300 hover:text-yellow-400"
+                  className="text-sm text-white/50 transition-colors duration-300 hover:text-gold-light"
                 >
                   09-401509091
                 </a>
@@ -184,7 +171,7 @@ export default function Footer() {
 
                 <a
                   href="mailto:santisukha152002"
-                  className="break-all text-sm text-white/50 transition-colors duration-300 hover:text-yellow-400"
+                  className="break-all text-sm text-white/50 transition-colors duration-300 hover:text-gold-light"
                 >
                   santisukha152002
                 </a>
@@ -196,9 +183,7 @@ export default function Footer() {
                   Location
                 </p>
 
-                <p className="text-sm text-white/50">
-                  Pakokku, Myanmar
-                </p>
+                <p className="text-sm text-white/50">Pakokku, Myanmar</p>
               </div>
             </div>
           </div>
@@ -220,10 +205,9 @@ export default function Footer() {
                   href="https://www.facebook.com/profile.php?id=61578704758939"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center gap-2 text-sm text-white/40 transition-colors duration-300 hover:text-yellow-400"
+                  className="group flex items-center gap-2 text-sm text-white/40 transition-colors duration-300 hover:text-gold-light"
                 >
                   Facebook
-
                   <span className="text-white/20 transition-transform duration-300 group-hover:translate-x-1">
                     ↗
                   </span>
@@ -235,10 +219,9 @@ export default function Footer() {
                   href="https://www.youtube.com/@mahasumerukahtinadanamyanm8000"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center gap-2 text-sm text-white/40 transition-colors duration-300 hover:text-yellow-400"
+                  className="group flex items-center gap-2 text-sm text-white/40 transition-colors duration-300 hover:text-gold-light"
                 >
                   YouTube
-
                   <span className="text-white/20 transition-transform duration-300 group-hover:translate-x-1">
                     ↗
                   </span>
@@ -250,11 +233,10 @@ export default function Footer() {
             <button
               type="button"
               onClick={() => scrollToSection("home")}
-              className="group flex items-center gap-3 self-start text-[9px] uppercase tracking-[0.3em] text-white/30 transition-colors duration-300 hover:text-yellow-400 sm:self-auto"
+              className="group flex items-center gap-3 self-start text-[9px] uppercase tracking-[0.3em] text-white/30 transition-colors duration-300 hover:text-gold-light sm:self-auto"
             >
               Back to top
-
-              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 transition-all duration-300 group-hover:border-yellow-500/40">
+              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 transition-all duration-300 group-hover:border-gold/40">
                 <svg
                   className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-1"
                   viewBox="0 0 20 20"
@@ -282,9 +264,7 @@ export default function Footer() {
             © {new Date().getFullYear()} Sasana Byatti Santi Sukha Monastery
           </p>
 
-          <p>
-            All rights reserved.
-          </p>
+          <p>All rights reserved.</p>
         </div>
       </div>
     </footer>

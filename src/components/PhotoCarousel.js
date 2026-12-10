@@ -76,10 +76,10 @@ export default function PhotoCarousel() {
       />
 
       {/* Dark Overlay */}
-      <div className="pointer-events-none absolute inset-0 bg-[#0b0a08]/70" />
+      <div className="pointer-events-none absolute inset-0 bg-[#11100e]/85" />
 
       {/* Ambient Gold Glow */}
-      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[500px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-yellow-500/[0.025] blur-[140px]" />
+      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[500px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold/[0.025] blur-[140px]" />
 
       {/* =====================================================
           CONTENT
@@ -91,9 +91,9 @@ export default function PhotoCarousel() {
         <div className="mb-10 flex flex-col justify-between gap-6 sm:mb-12 md:flex-row md:items-end">
           <div>
             <div className="mb-5 flex items-center gap-4">
-              <span className="h-px w-10 bg-yellow-500/60" />
+              <span className="h-px w-10 bg-gold/60" />
 
-              <span className="text-[10px] uppercase tracking-[0.45em] text-yellow-500/70 sm:text-xs">
+              <span className="text-[10px] uppercase tracking-[0.32em] text-gold-soft/90 sm:text-xs">
                 Gallery
               </span>
             </div>
@@ -102,7 +102,7 @@ export default function PhotoCarousel() {
               Moments from
               <br />
 
-              <span className="font-serif italic text-yellow-400/90">
+              <span className="font-serif italic text-gold-light/90">
                 Our Monastery
               </span>
             </h2>
@@ -151,7 +151,7 @@ export default function PhotoCarousel() {
                   {/* Bottom Caption */}
                   <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-10 lg:p-12">
                     <div className="max-w-xl">
-                      <p className="mb-3 text-[9px] uppercase tracking-[0.35em] text-yellow-400/70">
+                      <p className="mb-3 text-[9px] uppercase tracking-[0.35em] text-gold-light/70">
                         Sasana Byatti Santisukha Parahita Monastery
                       </p>
 
@@ -176,10 +176,10 @@ export default function PhotoCarousel() {
             <button
               onClick={previous}
               aria-label="Previous image"
-              className="group flex h-11 w-11 items-center justify-center border border-white/20 bg-black/20 backdrop-blur-sm transition-all duration-300 hover:border-yellow-500/60 hover:bg-black/40 sm:h-12 sm:w-12"
+              className="group flex h-11 w-11 items-center justify-center border border-white/20 bg-black/20 backdrop-blur-sm transition-all duration-300 hover:border-gold/60 hover:bg-black/40 sm:h-12 sm:w-12"
             >
               <svg
-                className="h-4 w-4 text-white/60 transition-transform duration-300 group-hover:-translate-x-1 group-hover:text-yellow-400"
+                className="h-4 w-4 text-white/60 transition-transform duration-300 group-hover:-translate-x-1 group-hover:text-gold-light"
                 viewBox="0 0 20 20"
                 fill="none"
               >
@@ -197,10 +197,10 @@ export default function PhotoCarousel() {
             <button
               onClick={next}
               aria-label="Next image"
-              className="group flex h-11 w-11 items-center justify-center border border-white/20 bg-black/20 backdrop-blur-sm transition-all duration-300 hover:border-yellow-500/60 hover:bg-black/40 sm:h-12 sm:w-12"
+              className="group flex h-11 w-11 items-center justify-center border border-white/20 bg-black/20 backdrop-blur-sm transition-all duration-300 hover:border-gold/60 hover:bg-black/40 sm:h-12 sm:w-12"
             >
               <svg
-                className="h-4 w-4 text-white/60 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-yellow-400"
+                className="h-4 w-4 text-white/60 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-gold-light"
                 viewBox="0 0 20 20"
                 fill="none"
               >
@@ -222,7 +222,7 @@ export default function PhotoCarousel() {
         <div className="mt-6 flex items-center gap-5">
           <div className="h-px flex-1 bg-white/[0.08]">
             <div
-              className="h-px bg-yellow-500/70 transition-all duration-700"
+              className="h-px bg-gold/70 transition-all duration-700"
               style={{
                 width: `${progress}%`,
               }}

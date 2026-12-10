@@ -21,9 +21,6 @@ export default function AboutUs() {
       id="about"
       className="relative overflow-hidden bg-transparent py-24 sm:py-32 lg:py-40"
     >
-      {/* =====================================================
-          BACKGROUND YEAR
-      ====================================================== */}
       <div
         className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 select-none"
         aria-hidden="true"
@@ -33,23 +30,17 @@ export default function AboutUs() {
         </span>
       </div>
 
-      {/* Ambient Glow */}
       <div
         className="pointer-events-none absolute left-1/2 top-20 h-[350px] w-[350px] -translate-x-1/2 rounded-full bg-yellow-500/[0.035] blur-[120px]"
         aria-hidden="true"
       />
 
       <div className="relative mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
-        {/* =====================================================
-            TOP LABEL
-        ====================================================== */}
         <div
           className="mb-16 flex items-center gap-4 transition-all duration-1000 sm:mb-20"
           style={{
             opacity: animate ? 1 : 0,
-            transform: animate
-              ? "translateY(0)"
-              : "translateY(20px)",
+            transform: animate ? "translateY(0)" : "translateY(20px)",
           }}
         >
           <span className="h-px w-10 bg-yellow-500/60" />
@@ -61,22 +52,15 @@ export default function AboutUs() {
           <span className="h-px w-10 bg-yellow-500/60" />
         </div>
 
-        {/* =====================================================
-            MAIN CONTENT
-        ====================================================== */}
         <div className="grid gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-20">
-          {/* LEFT */}
           <div
             className="transition-all duration-1000"
             style={{
               opacity: animate ? 1 : 0,
-              transform: animate
-                ? "translateX(0)"
-                : "translateX(-40px)",
+              transform: animate ? "translateX(0)" : "translateX(-40px)",
               transitionDelay: "150ms",
             }}
           >
-            {/* Year */}
             <div className="mb-6 flex items-center gap-4">
               <span className="text-sm font-medium tracking-[0.3em] text-yellow-500">
                 EST.
@@ -101,14 +85,11 @@ export default function AboutUs() {
             <div className="mt-10 h-px w-20 bg-yellow-500/50" />
           </div>
 
-          {/* RIGHT */}
           <div
             className="transition-all duration-1000"
             style={{
               opacity: animate ? 1 : 0,
-              transform: animate
-                ? "translateX(0)"
-                : "translateX(40px)",
+              transform: animate ? "translateX(0)" : "translateX(40px)",
               transitionDelay: "300ms",
             }}
           >
@@ -130,8 +111,8 @@ export default function AboutUs() {
               <p className="mt-6 text-sm leading-7 text-white/40 sm:text-base sm:leading-8">
                 Since our founding, compassionate volunteer teachers and
                 generous supporters have helped us provide opportunities for
-                hundreds of students. We believe education is the foundation
-                for a better tomorrow.
+                hundreds of students. We believe education is the foundation for
+                a better tomorrow.
               </p>
 
               <p className="mt-6 text-sm leading-7 text-white/40 sm:text-base sm:leading-8">
@@ -140,13 +121,10 @@ export default function AboutUs() {
                 volunteers who share our vision.
               </p>
 
-              {/* CTA */}
               <button
                 onClick={scrollToMore}
                 className="group mt-10 inline-flex items-center gap-5 text-xs font-medium uppercase tracking-[0.3em] text-white transition-colors duration-300 hover:text-yellow-400"
               >
-                <span>Learn More About Us</span>
-
                 <span className="relative flex h-8 w-8 items-center justify-center rounded-full border border-white/20 transition-all duration-300 group-hover:border-yellow-500/60">
                   <svg
                     className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1"
@@ -167,21 +145,15 @@ export default function AboutUs() {
           </div>
         </div>
 
-        {/* =====================================================
-            STATS
-        ====================================================== */}
         <div
           className="mt-24 border-y border-white/[0.08] transition-all duration-1000 sm:mt-32"
           style={{
             opacity: animate ? 1 : 0,
-            transform: animate
-              ? "translateY(0)"
-              : "translateY(30px)",
+            transform: animate ? "translateY(0)" : "translateY(30px)",
             transitionDelay: "500ms",
           }}
         >
           <div className="grid grid-cols-1 divide-y divide-white/[0.08] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-            {/* Stat 1 */}
             <div className="px-6 py-8 text-center sm:py-10">
               <p className="text-3xl font-light tracking-tight text-white sm:text-4xl">
                 2005
@@ -192,7 +164,6 @@ export default function AboutUs() {
               </p>
             </div>
 
-            {/* Stat 2 */}
             <div className="px-6 py-8 text-center sm:py-10">
               <p className="text-3xl font-light tracking-tight text-white sm:text-4xl">
                 100<span className="text-yellow-500">+</span>
@@ -203,7 +174,6 @@ export default function AboutUs() {
               </p>
             </div>
 
-            {/* Stat 3 */}
             <div className="px-6 py-8 text-center sm:py-10">
               <p className="text-3xl font-light tracking-tight text-white sm:text-4xl">
                 Free
@@ -216,9 +186,6 @@ export default function AboutUs() {
           </div>
         </div>
 
-        {/* =====================================================
-            CLOSING
-        ====================================================== */}
         <div
           className="mt-20 text-center transition-all duration-1000 sm:mt-28"
           style={{
@@ -226,8 +193,6 @@ export default function AboutUs() {
             transitionDelay: "700ms",
           }}
         >
-          <span className="text-lg text-yellow-500/60">✦</span>
-
           <p className="mx-auto mt-5 max-w-xl font-serif text-lg italic leading-8 text-white/40 sm:text-xl">
             “Education is not simply the preparation for life; it is a way of
             creating a better future for our community.”

@@ -40,7 +40,7 @@ export default function Header() {
   };
 
   return (
-    <header className="fixed left-0 top-0 z-50 w-full border-b border-white/[0.06] bg-[#0d0b08]/70 backdrop-blur-xl">
+    <header className="fixed left-0 top-0 z-50 w-full border-b border-white/[0.1] bg-[#171511]/90 shadow-[0_8px_32px_rgba(0,0,0,0.22)] backdrop-blur-xl">
       <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
         {/* =====================================================
             LOGO
@@ -49,7 +49,7 @@ export default function Header() {
         <button
           type="button"
           onClick={() => handleNavClick("home")}
-          className="group flex min-w-0 items-center gap-3"
+          className="group flex min-w-0 items-center gap-3 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-light"
         >
           <div className="relative shrink-0">
             <img
@@ -59,7 +59,7 @@ export default function Header() {
             />
 
             {/* Subtle glow */}
-            <div className="pointer-events-none absolute inset-0 rounded-full bg-yellow-500/10 blur-xl" />
+            <div className="pointer-events-none absolute inset-0 rounded-full bg-gold/10 blur-xl" />
           </div>
 
           <div className="hidden min-w-0 sm:block">
@@ -81,7 +81,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("home")}
-            className="text-[11px] font-medium uppercase tracking-[0.2em] text-white/60 transition-colors duration-300 hover:text-yellow-400"
+            className="text-[11px] font-medium uppercase tracking-[0.16em] text-white/75 transition-colors duration-300 hover:text-gold-soft"
           >
             Home
           </button>
@@ -89,7 +89,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("events")}
-            className="text-[11px] font-medium uppercase tracking-[0.2em] text-white/60 transition-colors duration-300 hover:text-yellow-400"
+            className="text-[11px] font-medium uppercase tracking-[0.16em] text-white/75 transition-colors duration-300 hover:text-gold-soft"
           >
             Events
           </button>
@@ -97,7 +97,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("about")}
-            className="text-[11px] font-medium uppercase tracking-[0.2em] text-white/60 transition-colors duration-300 hover:text-yellow-400"
+            className="text-[11px] font-medium uppercase tracking-[0.16em] text-white/75 transition-colors duration-300 hover:text-gold-soft"
           >
             About
           </button>
@@ -105,7 +105,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("gallery")}
-            className="text-[11px] font-medium uppercase tracking-[0.2em] text-white/60 transition-colors duration-300 hover:text-yellow-400"
+            className="text-[11px] font-medium uppercase tracking-[0.16em] text-white/75 transition-colors duration-300 hover:text-gold-soft"
           >
             Gallery
           </button>
@@ -113,7 +113,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("contact")}
-            className="group ml-2 inline-flex items-center gap-3 rounded-full border border-yellow-500/40 bg-yellow-500/10 px-5 py-2.5 text-[10px] font-medium uppercase tracking-[0.2em] text-yellow-400 transition-all duration-300 hover:border-yellow-400/70 hover:bg-yellow-500/20"
+            className="group ml-2 inline-flex items-center gap-3 rounded-full border border-gold/70 bg-gold px-5 py-2.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#18140d] transition-all duration-300 hover:border-gold-light hover:bg-gold-light"
           >
             Contact
 
@@ -142,7 +142,7 @@ export default function Header() {
           onClick={() => setIsOpen(!isOpen)}
           aria-label={isOpen ? "Close menu" : "Open menu"}
           aria-expanded={isOpen}
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/70 transition-all duration-300 hover:border-yellow-500/40 hover:text-yellow-400 md:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white/80 transition-all duration-300 hover:border-gold-light/60 hover:text-gold-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-light md:hidden"
         >
           {isOpen ? (
             <svg
@@ -181,7 +181,7 @@ export default function Header() {
       ====================================================== */}
 
       <div
-        className={`overflow-hidden border-t border-white/[0.06] bg-[#0d0b08]/95 backdrop-blur-xl transition-all duration-500 md:hidden ${
+        className={`overflow-hidden border-t border-white/[0.1] bg-[#171511]/[0.98] backdrop-blur-xl transition-all duration-500 md:hidden ${
           isOpen
             ? "max-h-[420px] opacity-100"
             : "max-h-0 border-t-transparent opacity-0"
@@ -191,7 +191,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("home")}
-            className="border-b border-white/[0.06] py-4 text-left text-[10px] font-medium uppercase tracking-[0.3em] text-white/60 transition-colors hover:text-yellow-400"
+            className="border-b border-white/[0.08] py-4 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
           >
             Home
           </button>
@@ -199,7 +199,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("events")}
-            className="border-b border-white/[0.06] py-4 text-left text-[10px] font-medium uppercase tracking-[0.3em] text-white/60 transition-colors hover:text-yellow-400"
+            className="border-b border-white/[0.08] py-4 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
           >
             Events
           </button>
@@ -207,7 +207,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("about")}
-            className="border-b border-white/[0.06] py-4 text-left text-[10px] font-medium uppercase tracking-[0.3em] text-white/60 transition-colors hover:text-yellow-400"
+            className="border-b border-white/[0.08] py-4 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
           >
             About
           </button>
@@ -215,7 +215,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("gallery")}
-            className="border-b border-white/[0.06] py-4 text-left text-[10px] font-medium uppercase tracking-[0.3em] text-white/60 transition-colors hover:text-yellow-400"
+            className="border-b border-white/[0.08] py-4 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-white/75 transition-colors hover:text-gold-soft"
           >
             Gallery
           </button>
@@ -223,7 +223,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => handleNavClick("contact")}
-            className="mt-5 flex items-center justify-between rounded-full border border-yellow-500/40 bg-yellow-500/10 px-5 py-3.5 text-left text-[10px] font-medium uppercase tracking-[0.25em] text-yellow-400 transition-all hover:bg-yellow-500/20"
+            className="mt-5 flex items-center justify-between rounded-full border border-gold/70 bg-gold px-5 py-3.5 text-left text-[10px] font-semibold uppercase tracking-[0.2em] text-[#18140d] transition-all hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-soft"
           >
             Contact
 
